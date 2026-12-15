@@ -4,17 +4,16 @@ import BadgeIcon from '@mui/icons-material/Badge'
 import CodeIcon from '@mui/icons-material/Code'
 import BoxIcon from '@mui/icons-material/CheckBoxOutlineBlank'
 import CarRentalIcon from '@mui/icons-material/CarRental'
-import ExploreIcon from '@mui/icons-material/Explore'
-
+import DashboardCustomizeIcon from '@mui/icons-material/DashboardCustomize'
 import IboatsIcon from '@mui/icons-material/DirectionsBoatFilled'
 import PropTypes from 'prop-types'
 
 /* eslint-disable max-lines */
 
 import {
-  CompassCover,
-  CompassFinancial,
-  CompassFitness,
+  PortalOverview,
+  PortalExpenses,
+  PortalAssistant,
   PlusOneDash,
   AzdeqStart,
   IboatsCreateBoat,
@@ -59,24 +58,24 @@ import {
 
 const experience = [
   {
-    id: 'compass',
-    label: 'Compass Boards (portfolio project)',
+    id: 'portal',
+    label: 'Portal Boards (Independent SaaS project)',
     title: 'Full Stack Web Developer',
     relevantSkills: [
-      'Auth.js',
       'Claude API',
-      'Drizzle + Turso',
+      'Python + FastAPI',
+      'SQLModel + Turso',
       'Github',
       'TypeScript',
       'React Grid Layout',
     ],
     yearsActive: '2026 Present',
-    otherSkills: ['Mantine UI', 'Next.js', 'React'],
-    icon: <ExploreIcon fontSize="large" />,
+    otherSkills: ['Mantine UI', 'React', 'TanStack Query'],
+    icon: <DashboardCustomizeIcon fontSize="large" />,
     imgs: [
-      {img: CompassCover, label: 'Home'},
-      {img: CompassFinancial, label: 'Financial'},
-      {img: CompassFitness, label: 'Fitness'},
+      {img: PortalOverview, label: 'Overview'},
+      {img: PortalExpenses, label: 'Expenses'},
+      {img: PortalAssistant, label: 'AI Assistant', width: '30%'},
     ],
   },
   {
@@ -111,7 +110,7 @@ const experience = [
       'CSS',
       'JavaScript',
       'ESLint',
-      'GIT / GiutHub',
+      'GIT / GitHub',
       'HTML',
       'NPM',
       'MongoDB',
@@ -256,7 +255,7 @@ const experience = [
       {img: IboatsAd, label: 'Ad', width: '86%'},
       {img: IboatsSearch, label: 'Advanced Search'},
       {img: IboatsCheckout, label: 'Check Out'},
-      {img: IboatsCreateBoat, label: 'Creat Ad', width: '84%'},
+      {img: IboatsCreateBoat, label: 'Create Ad', width: '84%'},
       {img: IboatsFeatured, label: 'Featured Ad', width: '66%'},
       {img: IboatsOptions, label: 'Options'},
       {img: IboatsPromo, label: 'Promo'},

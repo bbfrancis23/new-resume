@@ -50,32 +50,38 @@ export default function AboutPageItem(props) {
             design patterns across products.
           </p>
           <p>
-            Most recently, worked as a React Developer at Enterprise Rental Cars, contributing to a
-            team responsible for building and maintaining reservation and rental agreement systems
-            used across the Alamo, National, Enterprise, and Enterprise Truck brands. Developed
-            automated test coverage using Cypress-Cucumber and Vitest to ensure system reliability
-            and catch regressions before release.
+            Most recently, I worked as a React Developer at Sparq on the Enterprise Rent-A-Car
+            account, on a team that built and maintained reservation and rental agreement systems
+            for the Alamo, National, Enterprise, and Enterprise Truck brands. I also built
+            high-traffic ticketing apps and wrote automated tests with Cypress-Cucumber and Vitest
+            to catch regressions before release.
           </p>
           <p>
-            I am currently working on getting the Claude Architect Certification, a Claude portfolio
-            project, and learning Python
+            Today I am building Portal Boards, an AI dashboard platform for small businesses, with
+            React, TypeScript, Python, FastAPI, and the Claude API. I use Claude Code every day and
+            am working toward the Claude Architect Certification.
           </p>
-
+          <Chip variant="skill" label="Angular" size="small" color="primary" />
           <Chip variant="skill" label="Auth.js" size="small" color="primary" />
           <Chip variant="skill" label="Claude" size="small" color="primary" />
           <Chip variant="skill" label="Claude API" size="small" color="primary" />
+          <Chip variant="skill" label="Claude Code" size="small" color="primary" />
           <Chip variant="skill" label="CSS" size="small" color="primary" />
-          <Chip variant="skill" label="ES Lint" size="small" color="primary" />
-          <Chip variant="skill" label="GIT" size="small" color="primary" />
+          <Chip variant="skill" label="ESLint" size="small" color="primary" />
+          <Chip variant="skill" label="FastAPI" size="small" color="primary" />
+          <Chip variant="skill" label="Git" size="small" color="primary" />
           <Chip variant="skill" label="HTML" size="small" color="primary" />
           <Chip variant="skill" label="JavaScript" size="small" color="primary" />
           <Chip variant="skill" label="Mantine UI" size="small" color="primary" />
           <Chip variant="skill" label="Material UI" size="small" color="primary" />
-          <Chip variant="skill" label="NextJS" size="small" color="primary" />
+          <Chip variant="skill" label="Next.js" size="small" color="primary" />
           <Chip variant="skill" label="NPM" size="small" color="primary" />
+          <Chip variant="skill" label="Python" size="small" color="primary" />
           <Chip variant="skill" label="React" size="small" color="primary" />
+          <Chip variant="skill" label="Redux" size="small" color="primary" />
           <Chip variant="skill" label="SCSS" size="small" color="primary" />
           <Chip variant="skill" label="SEO" size="small" color="primary" />
+          <Chip variant="skill" label="TanStack Query" size="small" color="primary" />
           <Chip variant="skill" label="TypeScript" size="small" color="primary" />
           <Chip variant="skill" label="UNIX" size="small" color="primary" />
           <Chip variant="skill" label="VS Code" size="small" color="primary" />
@@ -83,13 +89,14 @@ export default function AboutPageItem(props) {
           <br />
           <Chip variant="skill" label="Cypress" size="small" color="secondary" />
           <Chip variant="skill" label="Express" size="small" color="secondary" />
+          <Chip variant="skill" label="Jenkins" size="small" color="secondary" />
           <Chip variant="skill" label="MongoDB" size="small" color="secondary" />
           <Chip variant="skill" label="MySQL" size="small" color="secondary" />
-          <Chip variant="skill" label="NodeJS" size="small" color="secondary" />
-          <Chip variant="skill" label="PhotoShop" size="small" color="secondary" />
+          <Chip variant="skill" label="Node.js" size="small" color="secondary" />
+          <Chip variant="skill" label="Photoshop" size="small" color="secondary" />
           <Chip variant="skill" label="PostgreSQL" size="small" color="secondary" />
-          <Chip variant="skill" label="ViTest" size="small" color="secondary" />
           <Chip variant="skill" label="SQL" size="small" color="secondary" />
+          <Chip variant="skill" label="Vitest" size="small" color="secondary" />
           <br />
           <Chip variant="skill" label="AWS" size="small" color="primary" />
           <Chip variant="skill" label="Vercel" size="small" color="primary" />

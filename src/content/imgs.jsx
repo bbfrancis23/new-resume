@@ -67,15 +67,14 @@ import HawaiiThemeSidebar from '../img/theme/sidebar-backgrounds/beach-theme-sid
 import PirateThemeSidebar from '../img/theme/sidebar-backgrounds/pirate-theme-sidebar.jpg'
 import CorporateThemeSidebar from '../img/theme/sidebar-backgrounds/corporation-theme-sidebar.jpg'
 import MidnightThemeSidebar from '../img/theme/sidebar-backgrounds/midnight-theme-sidebar.jpg'
-
-import CompassCover from '../img/portfolio/compass/Compass-Cover.png'
-import CompassFinancial from '../img/portfolio/compass/Compass-Financial.png'
-import CompassFitness from '../img/portfolio/compass/Compass-Fitness.png'
+import PortalOverview from '../img/portfolio/portal/Portal-Overview.png'
+import PortalExpenses from '../img/portfolio/portal/Portal-Expenses.png'
+import PortalAssistant from '../img/portfolio/portal/Portal-Assistant.png'
 
 export {
-  CompassCover,
-  CompassFinancial,
-  CompassFitness,
+  PortalOverview,
+  PortalExpenses,
+  PortalAssistant,
   MidnightHero,
   HawaiiHero,
   ArizonaHero,
